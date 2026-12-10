@@ -1,0 +1,7 @@
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\bin\Debug\01_BasicPrograms.exe.config
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\bin\Debug\01_BasicPrograms.exe
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\bin\Debug\01_BasicPrograms.pdb
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\obj\Debug\01_BasicPrograms.csproj.AssemblyReference.cache
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\obj\Debug\01_BasicPrograms.csproj.CoreCompileInputs.cache
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\obj\Debug\01_BasicPrograms.exe
+G:\WIPRO\CsharpCodingPractice\01_BasicPrograms\obj\Debug\01_BasicPrograms.pdb
